@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platform</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/posts" class="navbar-brand">Blog Platform</a>
+    </header>
+
+    <div class="page-layout">
+        <main class="main-content">
+            <% for (post of posts){ %>
+            <div class="post-card">
+                <div class="post-body">
+                    <h3 class="post-author">@<%= post.user %></h3>
+                    <p class="post-content"><%= post.blog %></p>
+                </div>
+                <div class="post-actions">
+                    <a href="/posts/<%=post.id%>" class="button-secondary">View Post</a>
+                    <a href="/posts/<%=post.id%>/edit" class="button-secondary">Edit</a>
+                    <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+                        <button class="button-delete">Delete</button>
+                    </form>
+                </div>
+            </div>
+            <% } %>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <a href="/posts/new" class="button">Create Post</a>
+            </div>
+        </aside>
+    </div>
+    
+</body>
+</html>

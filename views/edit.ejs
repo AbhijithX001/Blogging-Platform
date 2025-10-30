@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/posts" class="navbar-brand">Blog Platform</a>
+    </header>
+
+    <main class="container">
+        <h2>Edit Your Post</h2>
+        <p>Post ID: <%=post.id%></p>
+        <p>Username: <%=post.user%></p>
+        
+        <form class="form-container" method="post" action="/posts/<%=post.id%>?_method=PATCH">
+            <textarea name="blog" id=""><%=post.blog%></textarea>
+            <button class="button">Submit Changes</button>
+        </form>
+    </main>
+
+</body>
+</html>

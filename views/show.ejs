@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/posts" class="navbar-brand">Blog Platform</a>
+    </header>
+
+    <main class="container">
+        <h3>Post Details</h3>
+        <p>Post ID: <%=post.id%></p>
+        <div class="post-detail">
+            <h4 class="post-detail-author">@<%=post.user%></h4>
+            <h5 class="post-detail-content"><%=post.blog%></h5>
+        </div>
+        <br>
+        <a href="/posts" class="button-secondary">Back to All Posts</a>
+    </main>
+    
+</body>
+</html>
