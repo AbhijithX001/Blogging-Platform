@@ -67,5 +67,5 @@ app.delete("/posts/:id",(req,res)=>{
 
 });
 app.listen(PORT,()=>{
-    console.log("port->8000, started and listening");
+    console.log(`port->${PORT}, started and listening in`);
 });
