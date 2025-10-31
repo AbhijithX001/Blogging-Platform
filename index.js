@@ -15,12 +15,12 @@ let posts=[
     {
         id: uuid(),
         user:"abhijith",
-        blog:"hi there i want to tell about coding"
+        blog:"hi there iam gonna about tell about coding"
     },
     {
         id: uuid(),
         user:"amal",
-        blog:"hi ther i want to tell about hardwork"
+        blog:"hello everybody"
     }
 ];
 
